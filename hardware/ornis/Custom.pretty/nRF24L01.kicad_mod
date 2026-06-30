@@ -1,0 +1,221 @@
+(footprint "nRF24L01"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "nRF24L01 breakout board")
+	(tags "nRF24L01 adapter breakout")
+	(property "Reference" "REF**"
+		(at 26 -3 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a51ebf8f-5b00-4c5b-b276-3603b5c1ed7e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "nRF24L01"
+		(at 13 5 0)
+		(layer "F.Fab")
+		(uuid "ded8e7aa-4df5-4d56-9de1-8105758265d7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3b2402bf-18ec-4c65-a035-040fce7453d2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "52770e83-8870-4544-9591-70a88cf98617")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 27.27 9.144)
+		(end 27.27 9.144)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f8233ac2-64b3-4d9c-aeaa-a3d0e578016d")
+	)
+	(fp_line
+		(start 27.6 -2.1)
+		(end 27.6 -2.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e431f7c3-62d8-46b4-8559-24b1502d5d84")
+	)
+	(fp_rect
+		(start -12 -4)
+		(end 29 11.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "82901aea-ba9d-4544-8bc0-28657a5e9567")
+	)
+	(fp_poly
+		(pts
+			(xy 27.8 0) (xy 28.136 0.24) (xy 28.136 -0.24) (xy 27.8 0)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "a5e3607f-7390-4a2f-9950-034833910714")
+	)
+	(fp_line
+		(start -1.75 -2.25)
+		(end -1.75 -2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e277eab4-a1b5-4f4b-81eb-4c719fced618")
+	)
+	(fp_line
+		(start 27.5 -2)
+		(end 27.5 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aba4fd40-4c3c-4907-80c5-1abcb0d667de")
+	)
+	(fp_text user "NRF32L01"
+		(at 3.5 3.75 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "10e03054-5d2f-4045-8e91-6db53fe96b59")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 13.5 2.5 0)
+		(layer "F.Fab")
+		(uuid "7f50555c-bb5c-44e8-a146-7852f80e3fac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 26 7.62)
+		(size 1.7 1.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e99fb193-0f7b-4271-9b5c-83f42b906c22")
+	)
+	(pad "2" thru_hole circle
+		(at 23.46 7.62)
+		(size 1.7 1.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3e1d86a9-e29e-43cb-a9dd-d3f581f2ab78")
+	)
+	(pad "3" thru_hole circle
+		(at 26 5.08)
+		(size 1.7 1.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ae33828d-def1-4711-9bf7-b8a0f883d899")
+	)
+	(pad "4" thru_hole circle
+		(at 23.46 5.08)
+		(size 1.7 1.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b7f07673-953b-4792-bf44-0f8a90d3b12f")
+	)
+	(pad "5" thru_hole circle
+		(at 26 2.54)
+		(size 1.7 1.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fcedf64e-ff27-4302-9dbc-75777a8283e9")
+	)
+	(pad "6" thru_hole circle
+		(at 23.46 2.54)
+		(size 1.7 1.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "34ad9e47-d28f-4684-bf7e-169915967648")
+	)
+	(pad "7" thru_hole rect
+		(at 26 0)
+		(size 1.7 1.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2b05ab39-aeeb-453a-8149-706572227ef5")
+	)
+	(pad "8" thru_hole circle
+		(at 23.46 0)
+		(size 1.7 1.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "69de45dc-7037-4ad4-8403-5a4ce5182618")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/RF_Module.3dshapes/nRF24L01_Breakout.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
